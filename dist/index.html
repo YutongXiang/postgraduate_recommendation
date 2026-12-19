@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>推免雷达 · 电信与通信方向</title>
+<meta name="description" content="追踪同济大学、东北大学、华中科技大学电信与通信方向 2027 推免季官方公告。">
+<link rel="icon" href="logo.svg"><link rel="alternate" type="application/rss+xml" href="feed.xml"><link rel="stylesheet" href="style.css">
+<script src="snapshot.js" defer></script><script src="app.js" defer></script></head>
+<body>
+<header><div class="wrap bar">
+<a href="./" class="logo"><img src="logo.svg" width="38" height="38" alt="">推免雷达</a>
+<nav><button id="home" class="on" data-i="grid">通知总览</button><button id="saved" data-i="bookmark">我的收藏<span id="count"></span></button><button id="monitor" data-i="pulse">站点监测</button></nav>
+<div class="tools"><button id="help" aria-label="使用说明" title="使用说明" data-i="help"></button><i></i><button class="rss" id="subscribe" data-i="rss">RSS 订阅</button></div></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="intro">
+<div class="kicker"><b></b><span id="year"></span> 推免季</div>
+<h1>推免信息看板</h1>
+<p id="direction"></p>
+<div class="metrics"><span data-i="school" id="schools"></span><i></i><span data-i="globe" id="sources"></span><i></i><span data-i="clock">每日 08:17 更新</span></div>
+</div></div></section>
+<div class="wrap content">
+<section class="filters" aria-label="公告筛选">
+<label class="search" data-i="search"><input type="search" id="query" placeholder="搜索院校、学院、通知标题或关键词" aria-label="关键词搜索"></label>
+<label class="select" data-i="school"><select id="school" aria-label="选择学校"></select></label>
+<label class="select" data-i="pin"><select id="region" aria-label="选择地区"></select></label>
+<label class="select" data-i="time"><select id="status" aria-label="报名状态"></select></label>
+<button id="reset" data-i="reset">重置</button>
+</section>
+<section class="panel">
+<div class="row"><div id="tabs"></div><label class="sort" data-i="sort"><select id="order" aria-label="排序"><option value="new">最新发布</option><option value="end">截止倒计时</option></select></label></div>
+<div class="notice"><span id="hint" role="status"></span><label class="season"><select id="season" aria-label="推免季"></select></label></div>
+<div id="list"></div><div id="pages"></div>
+</section>
+<footer id="health"><div class="footrow"><h2 data-i="pulse">站点监测</h2><span id="updated"></span></div><div id="sites"></div>
+<div class="footrow end"><span>数据来自高校研招网与学院官网，申请要求及时间以原文为准。</span><a href="https://github.com/YutongXiang/postgraduate_recommendation" target="_blank" rel="noopener">项目源码</a></div></footer>
+</div></main>
+<dialog id="dialog"><div class="close"><button id="x" aria-label="关闭" data-i="close"></button></div><div id="detail"></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>

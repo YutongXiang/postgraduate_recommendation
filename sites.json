@@ -1,0 +1,127 @@
+{
+  "season": 2027,
+  "history": 1,
+  "timeout": 16,
+  "interval": 1.8,
+  "retries": 2,
+  "user_agent": "TuimianRadar/1.0 (university admissions notices; daily public index)",
+  "keywords": [
+    "夏令营",
+    "预推免",
+    "推免",
+    "推荐免试",
+    "免试攻读",
+    "优秀大学生",
+    "优秀本科生",
+    "直接攻博",
+    "直接攻读博士",
+    "直博生",
+    "暑期学校",
+    "暑期学术",
+    "硕士研究生招生简章",
+    "硕士学位研究生招生章程",
+    "全国硕士研究生招生章程",
+    "免试研究生",
+    "推荐优秀应届本科毕业生",
+    "优秀大学生暑期",
+    "直博",
+    "暑期开放日",
+    "研学营",
+    "暑期研学"
+  ],
+  "exclude": "成绩公布|成绩公示|拟录取名单|拟推荐|复试名单|考核名单|获奖名单|单独考试|支教团|国优计划|中小学教师|临床医学|港澳台|招生考试科目|我院学子|成功举办|圆满|中关村学院|期智研究院|[本我]校推免资格|退役大学生|卓越工程师学院|少数民族高层次|征求意见|遴选实施细则|研究生支教团|招生专业目录|公示名单|骨干计划",
+  "defaults": {
+    "encoding": "utf-8",
+    "item": "li[id^=line_] > a[href*=\"info/\"]",
+    "date": "span",
+    "next": "a.Next[href]",
+    "pages": 1,
+    "content": "#vsb_content, .v_news_content",
+    "heading": "title"
+  },
+  "sites": [
+    {
+      "id": "tongji",
+      "school": "同济大学",
+      "region": "上海",
+      "college": "研究生招生网",
+      "lists": [
+        "https://yz.tongji.edu.cn/zsxw/ggtz.htm",
+        "https://yz.tongji.edu.cn/zsjz.htm",
+        "https://yz.tongji.edu.cn/glgd.htm",
+        "https://yz.tongji.edu.cn/zsxw/sszs.htm"
+      ]
+    },
+    {
+      "id": "tongji-see",
+      "school": "同济大学",
+      "region": "上海",
+      "college": "电子与信息工程学院",
+      "lists": [
+        "https://see.tongji.edu.cn/tzgg1.htm",
+        "https://see.tongji.edu.cn/jxgz/yjsjx/tzgg.htm"
+      ],
+      "item": "li > a[href*=\"info/\"]:has(p)",
+      "title": "p",
+      "next": ".p_next a",
+      "pages": 2
+    },
+    {
+      "id": "neu",
+      "school": "东北大学",
+      "region": "辽宁",
+      "college": "研究生招生信息网",
+      "lists": [
+        "https://yz.neu.edu.cn/5932/list.htm",
+        "https://yz.neu.edu.cn/5933/list.htm",
+        "https://yz.neu.edu.cn/5945/list.htm"
+      ],
+      "item": ".Article_Title a",
+      "date": ".Article_PublishDate",
+      "content": ".wp_articlecontent",
+      "next": "a.next",
+      "pages": 2
+    },
+    {
+      "id": "neu-cse",
+      "school": "东北大学",
+      "region": "辽宁",
+      "college": "计算机科学与工程学院",
+      "lists": [
+        "http://www.cse.neu.edu.cn/6274/list.htm"
+      ],
+      "item": ".news_title a",
+      "date": ".news_meta",
+      "content": ".wp_articlecontent",
+      "next": "a.next",
+      "pages": 3
+    },
+    {
+      "id": "hust",
+      "school": "华中科技大学",
+      "region": "湖北",
+      "college": "研究生招生信息网",
+      "lists": [
+        "https://gszs.hust.edu.cn/zsxx/ggtz.htm",
+        "https://gszs.hust.edu.cn/zsxx/zszc.htm",
+        "https://gszs.hust.edu.cn/zsjz/sszs.htm"
+      ],
+      "pages": 2,
+      "item": "li[id^=line_] > a[href*=\"info/\"], li[id^=line_] > a[href*=\"/info/\"]"
+    },
+    {
+      "id": "hust-ei",
+      "school": "华中科技大学",
+      "region": "湖北",
+      "college": "电子信息与通信学院",
+      "lists": [
+        "https://ei.hust.edu.cn/yjsjy/zsgz.htm",
+        "https://ei.hust.edu.cn/yjsjy/tzgg.htm"
+      ],
+      "item": "li .list_wen a.tit",
+      "date": ".list_time",
+      "next": "a.Next[href]",
+      "pages": 2
+    }
+  ]
+}
