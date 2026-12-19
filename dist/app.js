@@ -145,7 +145,7 @@ $('reset').onclick=clear;$('x').onclick=()=>$('dialog').close();
 $('dialog').onclick=e=>{if(e.target===$('dialog')&&e.clientX<$('dialog').getBoundingClientRect().left)$('dialog').close()};
 $('help').onclick=()=>modal(`<h2>使用说明</h2><h3>如何区分年份？</h3><p>2027 推免季对应 2028 级入学。若本季尚无公告，首页默认展示上一季真实通知，往届时间仅供参考。</p><h3>报名状态依据</h3><p>使用北京时间，截止前 72 小时标记为即将截止。只写日期时，默认从当日 00:00 开始、至 23:59 截止。“即日起”按发布日期推算。无法判定时请核对原文。</p><h3>采集范围</h3><p>仅跟踪已配置的官方栏目，包含校级通用政策。东北大学通信与电子工程系隶属计算机科学与工程学院。图片、附件及多批次通知可能提取不完整，所有申请以官网为准。</p><p>每日 08:17 为计划时间，实际更新可能延迟。点击底部站点查看上次采集结果。</p>`);
 $('subscribe').onclick=()=>{
- const feed=repo+'feed.xml';
+ const feed='https://yutongxiang.github.io/postgraduate_recommendation/feed.xml';
  modal(`<h2>RSS 订阅</h2><p>复制地址到 RSS 阅读器，接收本季新增或变更的官方通知。往届参考不会推送。</p><input readonly id="feed" aria-label="RSS 地址" value="${feed}"><button class="primary" id="copy">复制订阅地址</button>`);
  $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(feed);$('copy').textContent='已复制'}catch{$('feed').select();$('copy').textContent='已选中，请手动复制'}};
 };

@@ -1,9 +1,9 @@
 {
   "season": 2027,
   "history": 1,
-  "timeout": 16,
+  "timeout": 10,
   "interval": 1.8,
-  "retries": 2,
+  "retries": 1,
   "user_agent": "TuimianRadar/1.0 (university admissions notices; daily public index)",
   "keywords": [
     "夏令营",
@@ -107,7 +107,7 @@
         "https://gszs.hust.edu.cn/zsjz/sszs.htm"
       ],
       "pages": 2,
-      "item": "li[id^=line_] > a[href*=\"info/\"], li[id^=line_] > a[href*=\"/info/\"]"
+      "item": "li[id^=line_] > a[href*='info/']"
     },
     {
       "id": "hust-ei",

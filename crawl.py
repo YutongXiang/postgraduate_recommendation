@@ -212,13 +212,13 @@ def run(cfg,out,reader=None):
                         if re.search(site.get('exclude',cfg['exclude']),title):continue
                         season=season_of(title,date,year)
                         if season is None:
-                            warn(url,'缺少年份，无法判定推免季 '+title)
+                            warn(url,'缺少年份，无法判定推免季 '+title+' '+clean(body)[:65])
                             continue
                         if season not in years:continue
                         th=digest(sid,short_hash_text(title))
                         uid=byurl.get(digest(url)) or bytitle.get(th) or digest(sid,url)[:20]
                         prior=rows.get(uid)
-                        if prior and (not body.strip() or '正文选择器未命中' in issues) and prior.get('hasBody'):
+                        if prior and (not body.strip() or '正文选择器未命中' in issues or any(i.startswith('内嵌 PDF') for i in issues)) and prior.get('hasBody'):
                             prior['issues']=list(dict.fromkeys(prior['issues']+issues))
                             warn(url,'；'.join(issues)+'，保留上次正文')
                             continue
