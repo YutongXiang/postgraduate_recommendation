@@ -1,6 +1,6 @@
 window.SNAPSHOT={
   "season": 2027,
-  "updated": "2026-12-20T02:00:07+08:00",
+  "updated": "2026-12-20T13:14:33+08:00",
   "sites": [
     {
       "id": "tongji",
@@ -13,7 +13,7 @@ window.SNAPSHOT={
         "https://yz.tongji.edu.cn/glgd.htm",
         "https://yz.tongji.edu.cn/zsxw/sszs.htm"
       ],
-      "checked": "2026-12-20T01:58:35+08:00",
+      "checked": "2026-12-20T13:11:46+08:00",
       "errors": [],
       "pages": 4,
       "added": 0,
@@ -30,7 +30,7 @@ window.SNAPSHOT={
         "https://see.tongji.edu.cn/tzgg1.htm",
         "https://see.tongji.edu.cn/jxgz/yjsjx/tzgg.htm"
       ],
-      "checked": "2026-12-20T01:58:35+08:00",
+      "checked": "2026-12-20T13:11:46+08:00",
       "errors": [],
       "pages": 3,
       "added": 0,
@@ -48,7 +48,7 @@ window.SNAPSHOT={
         "https://yz.neu.edu.cn/5933/list.htm",
         "https://yz.neu.edu.cn/5945/list.htm"
       ],
-      "checked": "2026-12-20T01:58:35+08:00",
+      "checked": "2026-12-20T13:11:46+08:00",
       "errors": [],
       "pages": 5,
       "added": 0,
@@ -64,7 +64,7 @@ window.SNAPSHOT={
       "lists": [
         "http://www.cse.neu.edu.cn/6274/list.htm"
       ],
-      "checked": "2026-12-20T01:58:35+08:00",
+      "checked": "2026-12-20T13:11:46+08:00",
       "errors": [],
       "pages": 3,
       "added": 0,
@@ -82,13 +82,26 @@ window.SNAPSHOT={
         "https://gszs.hust.edu.cn/zsxx/zszc.htm",
         "https://gszs.hust.edu.cn/zsjz/sszs.htm"
       ],
-      "checked": "2026-12-20T01:58:35+08:00",
-      "errors": [],
-      "pages": 4,
+      "checked": "2026-12-20T13:11:46+08:00",
+      "errors": [
+        {
+          "url": "https://gszs.hust.edu.cn/zsxx/ggtz.htm",
+          "reason": "列表异常 <urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "url": "https://gszs.hust.edu.cn/zsxx/zszc.htm",
+          "reason": "列表异常 <urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "url": "https://gszs.hust.edu.cn/zsjz/sszs.htm",
+          "reason": "列表异常 <urlopen error [Errno 101] Network is unreachable>"
+        }
+      ],
+      "pages": 0,
       "added": 0,
-      "modified": 2,
+      "modified": 0,
       "reviews": 3,
-      "status": "成功"
+      "status": "解析异常"
     },
     {
       "id": "hust-ei",
@@ -99,13 +112,22 @@ window.SNAPSHOT={
         "https://ei.hust.edu.cn/yjsjy/zsgz.htm",
         "https://ei.hust.edu.cn/yjsjy/tzgg.htm"
       ],
-      "checked": "2026-12-20T01:58:35+08:00",
-      "errors": [],
-      "pages": 4,
+      "checked": "2026-12-20T13:11:46+08:00",
+      "errors": [
+        {
+          "url": "https://ei.hust.edu.cn/yjsjy/zsgz.htm",
+          "reason": "列表异常 <urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "url": "https://ei.hust.edu.cn/yjsjy/tzgg.htm",
+          "reason": "列表异常 <urlopen error [Errno 101] Network is unreachable>"
+        }
+      ],
+      "pages": 0,
       "added": 0,
       "modified": 0,
       "reviews": 0,
-      "status": "成功"
+      "status": "解析异常"
     }
   ],
   "items": [
@@ -146,7 +168,7 @@ window.SNAPSHOT={
       "type": "招生简章",
       "titleHash": "87c880800b6f075e21e423db70bb3e6da6fe1f220de48641c8c733406d28cf82",
       "hash": "de5f7d7202fc6f9c41df08aba374b5bd8d8f9a31e457468eb94e2982a72b5101",
-      "changed": "2026-12-20T01:58:35+08:00",
+      "changed": "2026-12-20T13:11:46+08:00",
       "summary": "同济大学2027年招收攻读硕士学位研究生招生章程https://yz.tongji.edu.cn/info/1018/4243.htm",
       "hasBody": true,
       "issues": [
